@@ -1,11 +1,8 @@
-/* Extra styles for the Designs page.
-   The rest comes from style.css and services.css */
 
 html {
   scroll-behavior: smooth;
 }
 
-/* ===== Jump links ===== */
 .jump {
   margin-top: 25px;
 }
@@ -28,7 +25,6 @@ html {
   color: white;
 }
 
-/* ===== Heading bar colors: six colors, used again in order ===== */
 .service.c1 h2 { border-left-color: #ff3d81; }
 .service.c2 h2 { border-left-color: #3d5afe; }
 .service.c3 h2 { border-left-color: #c6f432; }
@@ -36,7 +32,6 @@ html {
 .service.c5 h2 { border-left-color: #8b5cf6; }
 .service.c6 h2 { border-left-color: #22d3ee; }
 
-/* ===== Box colors (shown behind placeholders) ===== */
 .c1 .item { background-color: #ff3d81; }
 .c2 .item { background-color: #3d5afe; }
 .c3 .item { background-color: #c6f432; color: black; }
@@ -44,16 +39,14 @@ html {
 .c5 .item { background-color: #8b5cf6; }
 .c6 .item { background-color: #22d3ee; color: black; }
 
-/* ===== Every row stays in one horizontal line ===== */
 .row {
   display: flex;
   flex-wrap: nowrap;
 }
 
-/* ===== Instagram carousel sets ===== */
 .set {
   flex-shrink: 0;
-  margin-right: 30px;            /* space between one carousel and the next */
+  margin-right: 30px;           
 }
 
 .set-name {
@@ -64,15 +57,13 @@ html {
 .set-slides {
   display: flex;
   flex-wrap: nowrap;
-  gap: 8px;                      /* slides of one carousel sit close together */
+  gap: 8px;                      
 }
 
-/* ===== Boxes look clickable ===== */
 .item {
   cursor: pointer;
 }
 
-/* ===== Popup (hidden until a design is clicked) ===== */
 .lightbox {
   display: none;
   position: fixed;
@@ -102,7 +93,7 @@ html {
 .big-box img {
   display: block;
   max-width: 100%;
-  max-height: 75vh;              /* keeps tall images inside the screen */
+  max-height: 75vh;            
   border-radius: 8px;
 }
 
