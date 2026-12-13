@@ -1,7 +1,4 @@
-/* Extra styles for the Contact page.
-   The rest comes from style.css and services.css */
 
-/* ===== Two columns: form on the left, info on the right ===== */
 .contact-page {
   display: flex;
   gap: 50px;
@@ -16,7 +13,6 @@
   width: 300px;
 }
 
-/* ===== Form ===== */
 .field-label {
   display: block;
   margin: 20px 0 6px 0;
@@ -24,7 +20,7 @@
 }
 
 .field {
-  box-sizing: border-box;          /* keeps the padding inside the 100% width */
+  box-sizing: border-box;        
   width: 100%;
   padding: 12px;
   border: 2px solid #dddddd;
@@ -39,7 +35,6 @@
   outline: none;
 }
 
-/* Two fields side by side, stacking on small screens */
 .two {
   display: flex;
   flex-wrap: wrap;
@@ -51,7 +46,6 @@
   min-width: 200px;
 }
 
-/* Requirement choices as round buttons */
 .options {
   display: flex;
   flex-wrap: wrap;
@@ -70,7 +64,6 @@
   cursor: pointer;
 }
 
-/* Typing box for "Other" (hidden until chosen) */
 .other-box {
   display: none;
   margin-top: 5px;
@@ -100,7 +93,6 @@
   background-color: #3d5afe;
 }
 
-/* ===== Thank-you message (hidden until the form is sent) ===== */
 .thanks {
   display: none;
   margin-top: 30px;
@@ -125,12 +117,11 @@
   margin: 8px 0;
 }
 
-/* ===== Right column ===== */
 .contact-logo {
   display: block;
   width: 100px;
   height: 100px;
-  margin: 0 0 10px auto;           /* pushes the logo to the right */
+  margin: 0 0 10px auto;          
   object-fit: contain;
 }
 
@@ -139,7 +130,6 @@
   font-size: 20px;
 }
 
-/* Email, WhatsApp and Linktree buttons */
 .quick {
   display: block;
   margin-bottom: 10px;
@@ -160,7 +150,6 @@
 .email    { background-color: #ff3d81; }
 .linktree { background-color: black; }
 
-/* Account links */
 .social {
   display: flex;
   align-items: center;
@@ -197,10 +186,9 @@
 .d4 { background-color: #ff8a3d; color: black; }
 .d5 { background-color: #22d3ee; color: black; }
 
-/* ===== Responsive: smaller screens ===== */
 @media (max-width: 768px) {
   .contact-page {
-    flex-direction: column;        /* form first, then logo and links */
+    flex-direction: column;        
     gap: 20px;
   }
 
@@ -209,10 +197,10 @@
   }
 
   .contact-logo {
-    margin: 0 auto 10px auto;      /* logo centered on small screens */
+    margin: 0 auto 10px auto;    
   }
 }
-/* WhatsApp button in the thank-you box */
+
 .wa-button {
   display: inline-block;
   margin: 20px 0 0 10px;
@@ -228,18 +216,16 @@
   opacity: 0.8;
 }
 
-/* ===== Little shadow on buttons and links ===== */
 .quick, .social, .submit, .wa-button {
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
   transition: transform 0.3s, box-shadow 0.3s, opacity 0.3s, background-color 0.3s, border-color 0.3s;
 }
 
 .quick:hover, .social:hover, .submit:hover, .wa-button:hover {
-  transform: translateY(-2px);     /* lifts the button a little */
+  transform: translateY(-2px);    
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
 }
 
-/* ===== Icons ===== */
 .quick i {
   margin-right: 8px;
 }
@@ -249,9 +235,8 @@
   color: white;
 }
 
-/* Each account gets its own brand color */
-.d1 { background-color: #e1306c; }   /* Instagram */
-.d2 { background-color: #1877f2; }   /* Facebook */
-.d3 { background-color: #1769ff; }   /* Behance */
-.d4 { background-color: #e60023; }   /* Pinterest */
-.d5 { background-color: #0a66c2; }   /* LinkedIn */
+.d1 { background-color: #e1306c; }  
+.d2 { background-color: #1877f2; }   
+.d3 { background-color: #1769ff; }   
+.d4 { background-color: #e60023; }  
+.d5 { background-color: #0a66c2; }   
