@@ -1,4 +1,3 @@
-/* ===== Basic setup ===== */
 body {
   margin: 0;
   font-family: 'Poppins', Arial, sans-serif;
@@ -6,12 +5,11 @@ body {
   color: white;
 }
 
-/* ===== Navbar ===== */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;               /* links drop under the name on small screens */
+  flex-wrap: wrap;               
   padding: 20px 40px;
 }
 
@@ -35,34 +33,32 @@ body {
 }
 
 .links a:hover,
-.links a.current {               /* hover, and the page you are on */
+.links a.current {               
   color: #ff3d81;
 }
 
-/* ===== Hero ===== */
 .hero {
-  position: relative;            /* the buttons are placed inside this area */
+  position: relative;            
   height: 85vh;
   min-height: 600px;
   overflow: hidden;
-  background-color: black;       /* shows if the image is missing */
-  background-size: cover;        /* fills the whole area without stretching */
-  background-position: center;   /* keeps the middle of the image visible */
+  background-color: black;       
+  background-size: cover;        
+  background-position: center;   
 }
 
-/* Logo in a white circle with a pulsing pink ring */
 .logo {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 100px;                  /* 100 + 25 padding on each side = 150 total */
+  width: 100px;                  
   height: 100px;
   padding: 25px;
-  margin: -75px 0 0 -75px;       /* pulls it back by half of 150 */
-  background-color: white;       /* if your logo is white, change this to black */
+  margin: -75px 0 0 -75px;       
+  background-color: white;       
   border-radius: 50%;
   object-fit: contain;
-  z-index: 2;                    /* stays on top of the buttons */
+  z-index: 2;                    
   animation: pulse 2.5s infinite;
 }
 
@@ -71,11 +67,10 @@ body {
   to   { box-shadow: 0 0 0 40px rgba(255, 61, 129, 0); }
 }
 
-/* ===== Image buttons ===== */
 .box {
   position: absolute;
-  width: 190px;                  /* change this to make all buttons bigger or smaller */
-  transform: translate(-50%, -50%);   /* centres each button on its top/left point */
+  width: 190px;                 
+  transform: translate(-50%, -50%);   
   z-index: 1;
   transition: transform 0.3s;
   animation: popout 1s ease backwards, float 4s ease-in-out infinite;
@@ -84,16 +79,13 @@ body {
 .box img {
   display: block;
   width: 100%;
-  height: auto;                  /* keeps your PNG's shape */
-  filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.5));   /* shadow that follows the PNG's shape */
+  height: auto;                 
+  filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.5));   
 }
-
 .box:hover {
-  transform: translate(-50%, -50%) scale(1.1);   /* grows a little */
+  transform: translate(-50%, -50%) scale(1.1);  
 }
 
-/* Position and timing of each button.
-   The two delays are: pop out, then start floating. */
 .box1 { top: 24%; left: 20%; animation-delay: 0s, 1.2s; }
 .box2 { top: 24%; left: 50%; animation-delay: 0.2s, 1.4s; }
 .box3 { top: 24%; left: 80%; animation-delay: 0.4s, 1.6s; }
@@ -101,7 +93,6 @@ body {
 .box5 { top: 76%; left: 50%; animation-delay: 0.8s, 2s; }
 .box6 { top: 76%; left: 80%; animation-delay: 1s, 2.2s; }
 
-/* Starts at the centre; each button then moves to its own top and left */
 @keyframes popout {
   from {
     top: 50%;
@@ -109,7 +100,6 @@ body {
   }
 }
 
-/* Gentle up and down movement */
 @keyframes float {
   0%, 100% { translate: 0 0; }
   50%      { translate: 0 -10px; }
@@ -125,10 +115,9 @@ body {
   font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);   /* readable on any image */
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);  
 }
 
-/* ===== Client logo marquee ===== */
 .clients {
   background-color: white;
   color: black;
@@ -137,7 +126,7 @@ body {
 }
 
 .marquee {
-  overflow: hidden;              /* hides the part of the strip outside the screen */
+  overflow: hidden;             
 }
 
 .track {
@@ -147,14 +136,14 @@ body {
   animation: scroll 40s linear infinite;
 }
 
-.track span {                    /* text placeholders */
+.track span {                    
   margin: 0 30px;
   font-size: 28px;
   font-weight: 800;
   white-space: nowrap;
 }
 
-.track img {                     /* real logo images */
+.track img {                   
   margin: 0 30px;
   height: 50px;
 }
@@ -163,13 +152,11 @@ body {
   animation-play-state: paused;
 }
 
-/* Moves the strip left by half its length, then starts again */
 @keyframes scroll {
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
 }
 
-/* ===== Footer ===== */
 .footer {
   text-align: center;
   padding: 30px 20px;
@@ -183,7 +170,6 @@ body {
   color: #ff3d81;
 }
 
-/* ===== Back to top button ===== */
 .top-button {
   position: fixed;
   bottom: 20px;
@@ -202,7 +188,6 @@ body {
   background-color: #3d5afe;
 }
 
-/* ===== Responsive: smaller screens ===== */
 @media (max-width: 768px) {
   .navbar {
     padding: 15px 20px;
