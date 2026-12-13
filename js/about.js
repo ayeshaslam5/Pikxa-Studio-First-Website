@@ -1,4 +1,3 @@
-// Shows or hides the details inside one card
 function showText(id) {
   let text = document.getElementById(id);
 
@@ -9,7 +8,6 @@ function showText(id) {
   }
 }
 
-// Key press: 1, 2 or 3 opens the matching card
 document.onkeydown = function (event) {
   if (event.key === "1") {
     showText("text1");
