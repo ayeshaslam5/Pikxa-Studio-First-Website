@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us | Pikxa Studio</title>
   <link rel="icon" type="image/png" href="images/2.png">
-  <!-- Paste the same Google Fonts <link> line here that you use in index.html -->
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/services.css">
@@ -13,7 +12,6 @@
 </head>
 <body id="top">
 
-  <!-- ===== Navbar ===== -->
   <div class="navbar">
     <a href="index.html" class="brand">Pikxa Studio</a>
     <div class="links">
@@ -29,7 +27,6 @@
   <div class="content">
     <div class="contact-page">
 
-      <!-- ===== Left: the form ===== -->
       <div class="form-side">
         <h1>Contact Us</h1>
         <p class="intro">
@@ -38,7 +35,6 @@
 
                 <form id="contact-form" action="https://formspree.io/f/xljnjavg" method="POST" onsubmit="sendForm(event)">
 
-          <!-- Email subject, plus a hidden spam trap (leave both as they are) -->
           <input type="hidden" name="_subject" value="New project request from the Pikxa Studio website">
           <input type="text" name="_gotcha" style="display:none">
 
@@ -93,7 +89,6 @@
             <span class="option"><input type="radio" name="requirement" id="req-other" value="Other" onclick="checkOther()"><label for="req-other">Other</label></span>
           </div>
 
-          <!-- Shows only when "Other" is chosen -->
           <div class="other-box" id="other-box">
             <input type="text" id="other-text" name="other_requirement" class="field" placeholder="Type your requirement">
           </div>
@@ -106,7 +101,6 @@
           <button type="submit" class="submit" id="send-button">Send Request</button>
         </form>
 
-        <!-- ===== Shown after the form is sent ===== -->
         <div class="thanks" id="thanks">
           <h2>Thank you, <span id="out-name"></span>!</h2>
           <p>We've received your request and will get back to you shortly.</p>
@@ -120,15 +114,13 @@
           <button class="submit" onclick="newRequest()">Send Another Request</button>
           <a href="#" target="_blank" class="wa-button" id="wa-link">Also message us on WhatsApp</a>
 
-        </div>   <!-- this closes thanks -->
-      </div>   <!-- this closes the form side -->
+        </div>   
+      </div>  
 
-      <!-- ===== Right: logo, quick contact and accounts ===== -->
       <div class="info-side">
         <a href="index.html"><img src="images/logo.jpg" alt="Pikxa Studio logo" class="contact-logo"></a>
 
                 <h2>Quick contact</h2>
-        <!-- Replace the number, email and Linktree name with your own -->
         <a href="https://wa.me/923303334445" target="_blank" class="quick whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp us</a>
         <a href="mailto:pikxastudio@gmail.com" target="_blank" class="quick email"><i class="fa-solid fa-envelope"></i> Email us</a>
         <a href="https://linktr.ee/pikxastudio" target="_blank" class="quick linktree"><i class="fa-solid fa-link"></i> Our Linktree</a>
@@ -143,7 +135,6 @@
     </div>
   </div>
 
-  <!-- ===== Footer ===== -->
   <div class="footer">
     <p>
       <a href="index.html">Back to Home</a>
