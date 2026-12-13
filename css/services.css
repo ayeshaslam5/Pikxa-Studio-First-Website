@@ -1,4 +1,3 @@
-/* ===== Page colors (white page, black navbar like the home page) ===== */
 body {
   background-color: white;
   color: black;
@@ -9,11 +8,10 @@ body {
   background-color: black;
 }
 
-.links a.current {               /* the page you are on */
+.links a.current {               
   color: #ff3d81;
 }
 
-/* ===== Content area: same 40px side space as the navbar ===== */
 .content {
   padding: 30px 40px;
 }
@@ -31,7 +29,6 @@ h1 {
   max-width: 650px;
 }
 
-/* ===== One service block ===== */
 .service {
   margin-top: 60px;
 }
@@ -39,7 +36,7 @@ h1 {
 .service-head {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;         /* arrows line up with the bottom of the text */
+  align-items: flex-end;         
   flex-wrap: wrap;
   gap: 15px;
   margin-bottom: 20px;
@@ -58,14 +55,12 @@ h1 {
   line-height: 1.5;
 }
 
-/* Each service has its own color */
 .s1 h2 { border-left-color: #ff3d81; }
 .s2 h2 { border-left-color: #3d5afe; }
 .s3 h2 { border-left-color: #c6f432; }
 .s4 h2 { border-left-color: #ff8a3d; }
 .s5 h2 { border-left-color: #8b5cf6; }
 
-/* ===== Arrow buttons ===== */
 .arrows button {
   width: 44px;
   height: 44px;
@@ -83,22 +78,20 @@ h1 {
   background-color: #ff3d81;
 }
 
-/* ===== The carousel row ===== */
 .row {
   display: flex;
   gap: 20px;
-  overflow-x: auto;              /* lets the row scroll sideways */
-  scroll-behavior: smooth;       /* makes the arrow buttons glide */
-  scrollbar-width: none;         /* hides the scrollbar in Firefox */
+  overflow-x: auto;              
+  scroll-behavior: smooth;       
+  scrollbar-width: none;        
 }
 
-.row::-webkit-scrollbar {        /* hides the scrollbar in Chrome and Edge */
+.row::-webkit-scrollbar {        
   display: none;
 }
 
-/* ===== Design boxes (placeholders until you add images) ===== */
 .item {
-  flex-shrink: 0;                /* stops the boxes from squeezing together */
+  flex-shrink: 0;              
   display: flex;
   align-items: center;
   justify-content: center;
@@ -109,27 +102,24 @@ h1 {
   object-fit: cover;    
 }
 
-.item img {                      /* real images fill the box neatly */
+.item img {                    
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-/* Box shapes: one for each kind of design */
-.wide   { width: 320px; height: 180px; }   /* logos and thumbnails */
-.medium { width: 260px; height: 325px; }   /* content posts */
-.tall   { width: 200px; height: 280px; }   /* posters and flyers */
-.square { width: 240px; height: 240px; aspect-ratio: 1 / 1; }   /* social media posts */
+.wide   { width: 320px; height: 180px; }   
+.medium { width: 260px; height: 325px; }   
+.tall   { width: 200px; height: 280px; }   
+.square { width: 240px; height: 240px; aspect-ratio: 1 / 1; }  
 
-/* Box colors for each service */
 .s1 .item { background-color: #ff3d81; }
 .s2 .item { background-color: #3d5afe; }
 .s3 .item { background-color: #c6f432; color: black; }
 .s4 .item { background-color: #ff8a3d; color: black; }
 .s5 .item { background-color: #8b5cf6; }
 
-/* ===== Call to action (centered) ===== */
 .cta {
   text-align: center;
   margin-top: 70px;
@@ -155,7 +145,6 @@ h1 {
   background-color: black;
 }
 
-/* ===== Footer ===== */
 .footer {
   text-align: center;
   padding: 30px 20px;
@@ -170,7 +159,6 @@ h1 {
   color: #ff3d81;
 }
 
-/* ===== Back to top button ===== */
 .top-button {
   position: fixed;
   bottom: 20px;
@@ -189,7 +177,6 @@ h1 {
   background-color: #3d5afe;
 }
 
-/* ===== Responsive: smaller screens ===== */
 @media (max-width: 768px) {
   .content {
     padding: 20px;
