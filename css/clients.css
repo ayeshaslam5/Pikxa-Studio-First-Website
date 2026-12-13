@@ -1,21 +1,16 @@
-/* Extra styles for the Clients page.
-   The rest comes from style.css, services.css and designs.css */
-
-/* ===== Group titles ===== */
 .group-title {
   margin: 40px 0 15px 0;
   font-size: 22px;
 }
 
-/* ===== Client logo blocks ===== */
 .logo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));   /* as many blocks per row as fit, evenly spread */
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));   
   gap: 20px;
 }
 
 .logo-card {
-  box-sizing: border-box;          /* padding stays inside the 110px height */
+  box-sizing: border-box;        
   display: flex;
   align-items: center;
   justify-content: center;
@@ -23,7 +18,7 @@
   padding: 18px;
   background-color: white;
   border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);   /* the little shadow */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);   
   transition: transform 0.3s;
 }
 
@@ -34,10 +29,9 @@
 .logo-card img {
   max-width: 100%;
   max-height: 100%;
-  object-fit: contain;             /* logos shrink to fit, never stretch */
+  object-fit: contain;            
 }
 
-/* ===== Pookie Palette section ===== */
 .service h3 {
   margin: 35px 0 10px 0;
 }
@@ -53,7 +47,6 @@
   margin: 0;
 }
 
-/* ===== Followers table ===== */
 .growth-table {
   width: 100%;
   max-width: 500px;
